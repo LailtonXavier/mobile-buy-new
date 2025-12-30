@@ -37,12 +37,12 @@ export default {
     },
     
     updates: {
-      url: "https://u.expo.dev/66693bb9-98c3-4693-9045-abf3f553ba3e"
+      url: "https://u.expo.dev/bf570393-7d33-47b7-8193-aa749ad014d2"
     },
     
     extra: {
       eas: {
-        projectId: "66693bb9-98c3-4693-9045-abf3f553ba3e"
+        projectId: "bf570393-7d33-47b7-8193-aa749ad014d2"
       },
       EXPO_PUBLIC_OPENAI_API_KEY: process.env.EXPO_PUBLIC_OPENAI_API_KEY,
       EXPO_PUBLIC_CLOUDINARY_UPLOAD_PRESET: process.env.EXPO_PUBLIC_CLOUDINARY_UPLOAD_PRESET,
